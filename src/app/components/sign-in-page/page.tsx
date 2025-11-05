@@ -1,13 +1,6 @@
-import { Outfit } from "@next/font/google";
-
-const outfit = Outfit({
-  subsets: ["latin"],
-});
-
-export default async function signup() {
-  // const users = await prisma.user.findMany();
+export default function signInPage() {
   return (
-    <main className={outfit.className}>
+    <main>
       <div className="min-h-screen flex items-center justify-center p-6 bg-dark-100">
         <form className="backdrop-filter backdrop-blur-md backdrop-grayscale max-w-sm w-full bg-white/30 p-6 rounded-lg shadow-md">
           <div className="mb-5">
